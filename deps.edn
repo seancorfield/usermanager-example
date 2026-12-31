@@ -1,20 +1,20 @@
 {:paths ["resources" "src"]
- :deps {org.clojure/clojure {:mvn/version "1.13.0-alpha10"}
+ :deps {org.clojure/clojure {:mvn/version "1.13.0-alpha12"}
 
-        com.github.seancorfield/next.jdbc {:mvn/version "1.4.70"}
+        com.github.seancorfield/next.jdbc {:mvn/version "1.4.72"}
         com.stuartsierra/component {:mvn/version "1.2.0"}
 
-        compojure/compojure {:mvn/version "1.7.2"}
+        compojure/compojure {:mvn/version "1.8.0"}
         ring/ring {:mvn/version "1.15.6"}
         ring/ring-defaults {:mvn/version "0.7.1"}
 
-        selmer/selmer {:mvn/version "1.13.5"}
+        selmer/selmer {:mvn/version "1.13.6"}
 
-        org.xerial/sqlite-jdbc {:mvn/version "3.53.4.0"}}
+        org.xerial/sqlite-jdbc {:mvn/version "3.55.0.0"}}
  :aliases
  {:test {:extra-paths ["test"]
          :extra-deps
-         {com.h2database/h2 {:mvn/version "2.5.252"}
+         {com.h2database/h2 {:mvn/version "2.6.260"}
           io.github.cognitect-labs/test-runner
           {:git/tag "v0.5.1" :git/sha "dfb30dd"}}}
   :build {:replace-deps {io.github.clojure/tools.build
