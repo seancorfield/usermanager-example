@@ -2,10 +2,10 @@
 
  :deps {com.stuartsierra/component {:mvn/version "1.2.0"}
 
-        compojure/compojure {:mvn/version "1.7.2"}
-        ring/ring {:mvn/version "1.15.3"}
-        ring/ring-defaults {:mvn/version "0.7.0"}
+        compojure/compojure {:mvn/version "1.8.0"}
+        ring/ring {:mvn/version "1.15.6"}
+        ring/ring-defaults {:mvn/version "0.7.1"}
 
-        selmer/selmer {:mvn/version "1.13.0"}}
+        selmer/selmer {:mvn/version "1.13.6"}}
 
  :aliases {:test {:extra-paths ["test"]}}}
